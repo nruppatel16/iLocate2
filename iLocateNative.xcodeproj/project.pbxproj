@@ -6,6 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3A60AA2727B94399A19867D7 /* libPods-iLocateNativeUITests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 65FA9AED1744BF8EE381B46F /* libPods-iLocateNativeUITests.a */; };
+		6F12AD6E48CD127E1BE8FDD8 /* libPods-iLocateNativeTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 43B5208803934BFB70631588 /* libPods-iLocateNativeTests.a */; };
+		B216898073EA451A7F56B9FB /* Pods_iLocateNative.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AFE928AD79A78546949BB29C /* Pods_iLocateNative.framework */; };
+		D97566B12DEA79B900A32575 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = D97566B02DEA79B900A32575 /* FirebaseCore */; };
+		D97566B32DEA79B900A32575 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = D97566B22DEA79B900A32575 /* FirebaseFirestore */; };
+		D985EED02DDFE266009086AD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D985EECF2DDFE266009086AD /* Assets.xcassets */; };
+		F8A4571F2E22CDF4001B5226 /* GoogleMaps.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F8A4571E2E22CDF4001B5226 /* GoogleMaps.xcframework */; };
+		F8A457212E22CDF4001B5226 /* GoogleMapsBase.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F8A457202E22CDF4001B5226 /* GoogleMapsBase.xcframework */; };
+		F8A457232E22CDF4001B5226 /* GoogleMapsCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F8A457222E22CDF4001B5226 /* GoogleMapsCore.xcframework */; };
+		F8A457252E22CDF4001B5226 /* GooglePlaces.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F8A457242E22CDF4001B5226 /* GooglePlaces.xcframework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		D985EE9F2DDE77FD009086AD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,14 +37,41 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0D8613E4FB46975E1D80AEF0 /* Pods-iLocateNative.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iLocateNative.debug.xcconfig"; path = "Target Support Files/Pods-iLocateNative/Pods-iLocateNative.debug.xcconfig"; sourceTree = "<group>"; };
+		2528FEA4781D9DE802DE6EED /* Pods-iLocateNative.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iLocateNative.release.xcconfig"; path = "Target Support Files/Pods-iLocateNative/Pods-iLocateNative.release.xcconfig"; sourceTree = "<group>"; };
+		43B5208803934BFB70631588 /* libPods-iLocateNativeTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-iLocateNativeTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		65FA9AED1744BF8EE381B46F /* libPods-iLocateNativeUITests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-iLocateNativeUITests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F1502162AD469E6B413E369 /* Pods-iLocateNativeTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iLocateNativeTests.release.xcconfig"; path = "Target Support Files/Pods-iLocateNativeTests/Pods-iLocateNativeTests.release.xcconfig"; sourceTree = "<group>"; };
+		AFE928AD79A78546949BB29C /* Pods_iLocateNative.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_iLocateNative.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C98BFF5670B28C5AD754F7F0 /* Pods-iLocateNativeTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iLocateNativeTests.debug.xcconfig"; path = "Target Support Files/Pods-iLocateNativeTests/Pods-iLocateNativeTests.debug.xcconfig"; sourceTree = "<group>"; };
+		D1BEF9949E24B20FB40D3199 /* Pods-iLocateNativeUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iLocateNativeUITests.debug.xcconfig"; path = "Target Support Files/Pods-iLocateNativeUITests/Pods-iLocateNativeUITests.debug.xcconfig"; sourceTree = "<group>"; };
 		D985EE8E2DDE77FB009086AD /* iLocateNative.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iLocateNative.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D985EE9E2DDE77FD009086AD /* iLocateNativeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iLocateNativeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D985EEA82DDE77FD009086AD /* iLocateNativeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iLocateNativeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D985EECF2DDFE266009086AD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EA93BC29075AEE01094A91E8 /* Pods-iLocateNativeUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iLocateNativeUITests.release.xcconfig"; path = "Target Support Files/Pods-iLocateNativeUITests/Pods-iLocateNativeUITests.release.xcconfig"; sourceTree = "<group>"; };
+		F8A4571E2E22CDF4001B5226 /* GoogleMaps.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = GoogleMaps.xcframework; path = Pods/GoogleMaps/Maps/Frameworks/GoogleMaps.xcframework; sourceTree = "<group>"; };
+		F8A457202E22CDF4001B5226 /* GoogleMapsBase.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = GoogleMapsBase.xcframework; path = Pods/GoogleMaps/Base/Frameworks/GoogleMapsBase.xcframework; sourceTree = "<group>"; };
+		F8A457222E22CDF4001B5226 /* GoogleMapsCore.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = GoogleMapsCore.xcframework; path = Pods/GoogleMaps/Maps/Frameworks/GoogleMapsCore.xcframework; sourceTree = "<group>"; };
+		F8A457242E22CDF4001B5226 /* GooglePlaces.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = GooglePlaces.xcframework; path = Pods/GooglePlaces/Frameworks/GooglePlaces.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D904B36E2DDFF62B00F9E3FC /* Exceptions for "iLocateNative" folder in "iLocateNative" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D985EE8D2DDE77FB009086AD /* iLocateNative */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		D985EE902DDE77FB009086AD /* iLocateNative */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D904B36E2DDFF62B00F9E3FC /* Exceptions for "iLocateNative" folder in "iLocateNative" target */,
+			);
 			path = iLocateNative;
 			sourceTree = "<group>";
 		};
@@ -52,6 +92,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F8A4571F2E22CDF4001B5226 /* GoogleMaps.xcframework in Frameworks */,
+				F8A457212E22CDF4001B5226 /* GoogleMapsBase.xcframework in Frameworks */,
+				F8A457232E22CDF4001B5226 /* GoogleMapsCore.xcframework in Frameworks */,
+				F8A457252E22CDF4001B5226 /* GooglePlaces.xcframework in Frameworks */,
+				D97566B12DEA79B900A32575 /* FirebaseCore in Frameworks */,
+				D97566B32DEA79B900A32575 /* FirebaseFirestore in Frameworks */,
+				B216898073EA451A7F56B9FB /* Pods_iLocateNative.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +106,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6F12AD6E48CD127E1BE8FDD8 /* libPods-iLocateNativeTests.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,19 +114,50 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3A60AA2727B94399A19867D7 /* libPods-iLocateNativeUITests.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		4A0A4634154A5273E0B6133C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F8A4571E2E22CDF4001B5226 /* GoogleMaps.xcframework */,
+				F8A457202E22CDF4001B5226 /* GoogleMapsBase.xcframework */,
+				F8A457222E22CDF4001B5226 /* GoogleMapsCore.xcframework */,
+				F8A457242E22CDF4001B5226 /* GooglePlaces.xcframework */,
+				AFE928AD79A78546949BB29C /* Pods_iLocateNative.framework */,
+				43B5208803934BFB70631588 /* libPods-iLocateNativeTests.a */,
+				65FA9AED1744BF8EE381B46F /* libPods-iLocateNativeUITests.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		60466C0027381DA98AA29F8D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0D8613E4FB46975E1D80AEF0 /* Pods-iLocateNative.debug.xcconfig */,
+				2528FEA4781D9DE802DE6EED /* Pods-iLocateNative.release.xcconfig */,
+				C98BFF5670B28C5AD754F7F0 /* Pods-iLocateNativeTests.debug.xcconfig */,
+				6F1502162AD469E6B413E369 /* Pods-iLocateNativeTests.release.xcconfig */,
+				D1BEF9949E24B20FB40D3199 /* Pods-iLocateNativeUITests.debug.xcconfig */,
+				EA93BC29075AEE01094A91E8 /* Pods-iLocateNativeUITests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		D985EE852DDE77FB009086AD = {
 			isa = PBXGroup;
 			children = (
+				D985EECF2DDFE266009086AD /* Assets.xcassets */,
 				D985EE902DDE77FB009086AD /* iLocateNative */,
 				D985EEA12DDE77FD009086AD /* iLocateNativeTests */,
 				D985EEAB2DDE77FD009086AD /* iLocateNativeUITests */,
 				D985EE8F2DDE77FB009086AD /* Products */,
+				60466C0027381DA98AA29F8D /* Pods */,
+				4A0A4634154A5273E0B6133C /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -99,9 +178,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = D985EEB22DDE77FD009086AD /* Build configuration list for PBXNativeTarget "iLocateNative" */;
 			buildPhases = (
+				EF2A5CBFA9350B1085FC5304 /* [CP] Check Pods Manifest.lock */,
 				D985EE8A2DDE77FB009086AD /* Sources */,
 				D985EE8B2DDE77FB009086AD /* Frameworks */,
 				D985EE8C2DDE77FB009086AD /* Resources */,
+				FD7A9C7BCBAEF38006156F6B /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -112,6 +193,8 @@
 			);
 			name = iLocateNative;
 			packageProductDependencies = (
+				D97566B02DEA79B900A32575 /* FirebaseCore */,
+				D97566B22DEA79B900A32575 /* FirebaseFirestore */,
 			);
 			productName = iLocateNative;
 			productReference = D985EE8E2DDE77FB009086AD /* iLocateNative.app */;
@@ -121,6 +204,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = D985EEB52DDE77FD009086AD /* Build configuration list for PBXNativeTarget "iLocateNativeTests" */;
 			buildPhases = (
+				07AC9DB4E3072053D5E0367B /* [CP] Check Pods Manifest.lock */,
 				D985EE9A2DDE77FD009086AD /* Sources */,
 				D985EE9B2DDE77FD009086AD /* Frameworks */,
 				D985EE9C2DDE77FD009086AD /* Resources */,
@@ -134,8 +218,6 @@
 				D985EEA12DDE77FD009086AD /* iLocateNativeTests */,
 			);
 			name = iLocateNativeTests;
-			packageProductDependencies = (
-			);
 			productName = iLocateNativeTests;
 			productReference = D985EE9E2DDE77FD009086AD /* iLocateNativeTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -144,6 +226,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = D985EEB82DDE77FD009086AD /* Build configuration list for PBXNativeTarget "iLocateNativeUITests" */;
 			buildPhases = (
+				DDB9676E8DDD82D46895F795 /* [CP] Check Pods Manifest.lock */,
 				D985EEA42DDE77FD009086AD /* Sources */,
 				D985EEA52DDE77FD009086AD /* Frameworks */,
 				D985EEA62DDE77FD009086AD /* Resources */,
@@ -157,8 +240,6 @@
 				D985EEAB2DDE77FD009086AD /* iLocateNativeUITests */,
 			);
 			name = iLocateNativeUITests;
-			packageProductDependencies = (
-			);
 			productName = iLocateNativeUITests;
 			productReference = D985EEA82DDE77FD009086AD /* iLocateNativeUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -171,7 +252,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1620;
-				LastUpgradeCheck = 1620;
+				LastUpgradeCheck = 1640;
 				TargetAttributes = {
 					D985EE8D2DDE77FB009086AD = {
 						CreatedOnToolsVersion = 16.2;
@@ -195,6 +276,9 @@
 			);
 			mainGroup = D985EE852DDE77FB009086AD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D9119F482DE68F1C00F0DC7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D985EE8F2DDE77FB009086AD /* Products */;
 			projectDirPath = "";
@@ -212,6 +296,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D985EED02DDFE266009086AD /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -230,6 +315,96 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		07AC9DB4E3072053D5E0367B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-iLocateNativeTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DDB9676E8DDD82D46895F795 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-iLocateNativeUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		EF2A5CBFA9350B1085FC5304 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-iLocateNative-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		FD7A9C7BCBAEF38006156F6B /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iLocateNative/Pods-iLocateNative-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iLocateNative/Pods-iLocateNative-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-iLocateNative/Pods-iLocateNative-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		D985EE8A2DDE77FB009086AD /* Sources */ = {
@@ -304,6 +479,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = N8Q3PU9G5N;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -367,6 +543,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = N8Q3PU9G5N;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -390,15 +567,24 @@
 		};
 		D985EEB32DDE77FD009086AD /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0D8613E4FB46975E1D80AEF0 /* Pods-iLocateNative.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"iLocateNative/Preview Content\"";
-				DEVELOPMENT_TEAM = N8Q3PU9G5N;
 				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/Pods/GoogleMaps/Base/Frameworks",
+					"$(inherited)",
+					"$(PROJECT_DIR)/Pods/GooglePlaces/Frameworks",
+					"$(PROJECT_DIR)/Pods/GoogleMapsCore/Frameworks",
+					"$(PROJECT_DIR)/Pods/GoogleMaps/Maps/Frameworks",
+				);
+				"FRAMEWORK_SEARCH_PATHS[arch=*]" = "";
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iLocateNative/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -413,21 +599,31 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
+				"SYSTEM_FRAMEWORK_SEARCH_PATHS[arch=*]" = "$(inherited)";
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
 		D985EEB42DDE77FD009086AD /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2528FEA4781D9DE802DE6EED /* Pods-iLocateNative.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"iLocateNative/Preview Content\"";
-				DEVELOPMENT_TEAM = N8Q3PU9G5N;
 				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/Pods/GoogleMaps/Base/Frameworks",
+					"$(inherited)",
+					"$(PROJECT_DIR)/Pods/GooglePlaces/Frameworks",
+					"$(PROJECT_DIR)/Pods/GoogleMapsCore/Frameworks",
+					"$(PROJECT_DIR)/Pods/GoogleMaps/Maps/Frameworks",
+				);
+				"FRAMEWORK_SEARCH_PATHS[arch=*]" = "";
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iLocateNative/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -442,17 +638,18 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
+				"SYSTEM_FRAMEWORK_SEARCH_PATHS[arch=*]" = "$(inherited)";
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
 		D985EEB62DDE77FD009086AD /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C98BFF5670B28C5AD754F7F0 /* Pods-iLocateNativeTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = N8Q3PU9G5N;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				MARKETING_VERSION = 1.0;
@@ -467,11 +664,11 @@
 		};
 		D985EEB72DDE77FD009086AD /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6F1502162AD469E6B413E369 /* Pods-iLocateNativeTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = N8Q3PU9G5N;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
 				MARKETING_VERSION = 1.0;
@@ -486,10 +683,10 @@
 		};
 		D985EEB92DDE77FD009086AD /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1BEF9949E24B20FB40D3199 /* Pods-iLocateNativeUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = N8Q3PU9G5N;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nrup.iLocateNativeUITests;
@@ -503,10 +700,10 @@
 		};
 		D985EEBA2DDE77FD009086AD /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = EA93BC29075AEE01094A91E8 /* Pods-iLocateNativeUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = N8Q3PU9G5N;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.nrup.iLocateNativeUITests;
@@ -558,6 +755,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D9119F482DE68F1C00F0DC7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D97566B02DEA79B900A32575 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D9119F482DE68F1C00F0DC7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		D97566B22DEA79B900A32575 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D9119F482DE68F1C00F0DC7F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = D985EE862DDE77FB009086AD /* Project object */;
 }

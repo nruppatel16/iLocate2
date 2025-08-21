@@ -1,0 +1,6 @@
+framework module Pods_iLocateNative {
+  umbrella header "Pods-iLocateNative-umbrella.h"
+
+  export *
+  module * { export * }
+}
